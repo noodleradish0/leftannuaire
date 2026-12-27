@@ -177,6 +177,7 @@
 - [Le Média](https://www.lemediatv.fr/)
 - [Canard réfractaire](https://www.youtube.com/channel/UCWGsN59FON3vOtXCozQPsZQ)
   - [Actu réfractaire](https://www.youtube.com/channel/UCFemKOoYVrTGUhuVzuNPt4A)
+- [Elucid](https://elucid.media/)
   
 ### Culture et contre-culture
 - [Radio Nova](https://www.nova.fr/)
