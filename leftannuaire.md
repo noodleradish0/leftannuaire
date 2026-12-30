@@ -45,7 +45,7 @@
 
 ### Documentaires
 - Ni Dieu Ni Maître : Une histoire de l'anarchisme
-    * [Episode 1 & 2 : La Volupté de la destruction (1840-1914) et La Mémoire des vaincus (1911-1945)](https://www.youtube.com/watch?v=bgmClo2LPls)
+    * [Episode 1 & 2 : La Volupté de la destruction (1840-1914) et La Mémoire des vaincus (1911-1945)](https://peertube.fr/w/rUngD7gDyxhbWWZx9ucvF7)
     * [Episode 3 : Des Fleurs et des pavés (1945-1969)](https://www.youtube.com/watch?v=sqjGroqpies)
     * [Episode 4 : Les Réseaux de la colère (1965-2012)](https://www.youtube.com/watch?v=ktzzIXi4BDc)
 
@@ -177,7 +177,7 @@
 - [Le Média](https://www.lemediatv.fr/)
 - [Canard réfractaire](https://www.youtube.com/channel/UCWGsN59FON3vOtXCozQPsZQ)
   - [Actu réfractaire](https://www.youtube.com/channel/UCFemKOoYVrTGUhuVzuNPt4A)
-- [Elucid](https://elucid.media/)
+- [Elucid](https://elucid.media/) ([vidéos](https://www.youtube.com/@ElucidMedia))
   
 ### Culture et contre-culture
 - [Radio Nova](https://www.nova.fr/)
